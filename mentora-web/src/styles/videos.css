@@ -1,0 +1,40 @@
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 15px;
+}
+
+.video-card {
+  text-decoration: none;
+  color: black;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+  transition: transform 0.15s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-4px);
+}
+
+.video-card img {
+  width: 100%;
+  display: block;
+}
+
+.video-card div {
+  padding: 10px;
+  font-size: 14px;
+}
+.video-title {
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.video-title {
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}

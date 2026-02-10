@@ -1,0 +1,22 @@
+.reels-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.reel-card {
+  display: flex;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+.reel-info {
+  padding: 15px;
+}
+
+.reel-title {
+  font-weight: bold;
+}

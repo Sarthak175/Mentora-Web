@@ -1,0 +1,13 @@
+.activity-row {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.activity-text {
+  font-weight: 500;
+}
+
+.activity-time {
+  font-size: 12px;
+  opacity: 0.6;
+}

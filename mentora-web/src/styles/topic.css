@@ -1,0 +1,20 @@
+.topic-row {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+
+.topic-btn {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.topic-btn.active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}

@@ -1,0 +1,30 @@
+.lb-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+}
+
+.lb-table th,
+.lb-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.lb-table th {
+  background: #f3f4f6;
+  text-align: left;
+}
+
+.me {
+  background: #dbeafe;
+  font-weight: bold;
+}
+
+.lb-note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #666;
+}

@@ -1,0 +1,20 @@
+/* ===== Reset ===== */
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+/* headings polish */
+
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+}
+
+/* muted helper */
+
+.muted {
+  color: #64748b;
+}

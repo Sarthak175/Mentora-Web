@@ -1,0 +1,62 @@
+.group-card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  margin-top: 18px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+}
+
+.resource-box {
+  margin-top: 12px;
+}
+
+.resource-item {
+  background: #f3f4f6;
+  padding: 8px;
+  border-radius: 8px;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.resource-item span {
+  float: right;
+  color: #666;
+  font-size: 12px;
+}
+
+.resource-input {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.resource-input input {
+  flex: 1;
+  padding: 8px;
+}
+
+.resource-input button {
+  padding: 8px 12px;
+}
+.group-item {
+  padding: 10px;
+  border: 1px solid #ddd;
+  margin: 6px 0;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.chat-box {
+  height: 200px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.chat-msg {
+  background: #f5f5f5;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}

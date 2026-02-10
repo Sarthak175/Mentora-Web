@@ -1,0 +1,104 @@
+.dash2 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* HERO */
+
+.hero-card {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+.hero-stats {
+  font-weight: bold;
+  background: #f3f4f6;
+  padding: 10px 16px;
+  border-radius: 12px;
+}
+
+/* GRID */
+
+.dash2-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.left-col,
+.right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* CARDS */
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+}
+
+.progress-card .big {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.muted {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* PROGRESS BAR */
+
+.bar {
+  height: 14px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg,#60a5fa,#2563eb);
+  border-radius: 20px;
+  transition: width 0.6s ease;
+}
+
+
+/* SCHEDULE */
+
+.schedule-item {
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.stat-card {
+  text-align: center;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 6px;
+}

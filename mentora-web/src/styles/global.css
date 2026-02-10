@@ -1,0 +1,8 @@
+body {
+  font-family: Inter, system-ui, Arial;
+  color: #0f172a;
+}
+
+h1,h2,h3 {
+  letter-spacing: -0.02em;
+}

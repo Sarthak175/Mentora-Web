@@ -1,0 +1,12 @@
+.reminder-item {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.reminder-sent {
+  color: green;
+  font-weight: bold;
+  margin-left: 10px;
+}
